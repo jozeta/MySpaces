@@ -6,6 +6,8 @@ Releases follow the project's git tags. Entries were reconstructed from the comm
 
 ## [Unreleased]
 
+## [1.0.4] - 2026-12-22
+
 - MySpaces has its own icon (`Resources/AppIcon.icns`), in Finder and in the privacy settings.
 
 ## [1.0.3] - 2026-11-12

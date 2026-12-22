@@ -9,9 +9,13 @@ into the Dock.
 
 ![Mission Control's thumbnail row with custom desktop names](docs/screenshots/mission-control-thumbnails.png)
 
-**Version: 1.0.3** · [Changelog](CHANGELOG.md)
+**Version: 1.0.4** · [Changelog](CHANGELOG.md)
 
-## What's new in 1.0.3
+## What's new in 1.0.4
+
+- MySpaces has its own icon, in Finder and in the privacy settings.
+
+### 1.0.3
 
 - README: shows the current version, a "What's new" section and the screenshots in a captioned grid.
 - SwiftLint (`.swiftlint.yml`; naming and size rules off for the existing code). CI is waived until GitHub runners have Xcode 27.
